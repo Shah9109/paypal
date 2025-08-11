@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { FaEye, FaEyeSlash, FaArrowLeft } from 'react-icons/fa';
 import { useAuth } from '../contexts/AuthContext';
 import toast from 'react-hot-toast';
+import PayPalLogo from '../components/PayPalLogo';
 
 const LoginPage = () => {
   const [email, setEmail] = useState('');
@@ -48,7 +49,7 @@ const LoginPage = () => {
         transition={{ duration: 0.5 }}
       >
         <Link to="/" className="flex justify-center">
-          <div className="text-4xl font-bold text-paypal-blue">PayPal</div>
+          <PayPalLogo size="large" />
         </Link>
         <h2 className="mt-6 text-center text-3xl font-extrabold text-gray-900">
           Log in to your account

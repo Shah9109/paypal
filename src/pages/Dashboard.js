@@ -16,6 +16,7 @@ import {
   FaCreditCard
 } from 'react-icons/fa';
 import { useAuth } from '../contexts/AuthContext';
+import PayPalLogo from '../components/PayPalLogo';
 
 const Dashboard = () => {
   const { user, logout } = useAuth();
@@ -85,7 +86,7 @@ const Dashboard = () => {
         sidebarOpen ? 'translate-x-0' : '-translate-x-full'
       } transition-transform duration-300 ease-in-out lg:translate-x-0 lg:static lg:inset-0`}>
         <div className="flex items-center justify-between h-16 px-6 border-b">
-          <div className="text-2xl font-bold text-paypal-blue">PayPal</div>
+          <PayPalLogo size="small" />
           <button
             onClick={() => setSidebarOpen(false)}
             className="lg:hidden text-gray-500 hover:text-gray-700"

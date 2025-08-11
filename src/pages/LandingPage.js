@@ -16,6 +16,7 @@ import {
   FaInstagram
 } from 'react-icons/fa';
 import { useAuth } from '../contexts/AuthContext';
+import PayPalLogo from '../components/PayPalLogo';
 
 const LandingPage = () => {
   const { user } = useAuth();
@@ -104,10 +105,7 @@ const LandingPage = () => {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
               <Link to="/" className="flex items-center">
-                <svg className="w-8 h-8 mr-2" viewBox="0 0 24 24" fill="#0070ba">
-                  <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a.641.641 0 0 1 .633.74l-3.107 19.696c-.082.519-.53.901-1.054.901h-4.606a.641.641 0 0 1-.633-.74l.905-5.751h2.666c4.298 0 7.664-1.747 8.647-6.797.03-.149.054-.294.077-.437.292-1.867-.002-3.137-1.012-4.287C22.654 9.543 20.646 9 18.076 9h-7.46c-.524 0-.972.382-1.054.901L8.657 14.42h4.606c.524 0 .968-.382 1.05-.9l.905-5.751c.082-.519.53-.901 1.054-.901h4.95z"/>
-                </svg>
-                <div className="text-2xl font-bold text-paypal-blue">PayPal</div>
+                <PayPalLogo size="medium" />
               </Link>
             </div>
             
